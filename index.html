@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Ropa</title>
+</head>
+<body bgcolor="#FFEFD0">
+
+    <table width="100%" height="200" border="1" bordercolor="black">
+        <tr bgcolor="white">
+            <td width="30%">
+                <center><img width="120px" height="120px" src="logo animacion.png" alt="Logo Tienda"></center>
+            </td>
+            <td>
+                <center>
+                    <h1><font color="darkred">Tienda de Ropa Femenina</font></h1>
+                    <h3><font color="bourgeos">Renueva tu Armario con Nosotros</font></h3>
+                </center>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%">
+        <tr bgcolor="black" height="40">
+            <td width="33%"><center><font size="5px" color="white">Inicio</font></center></td>
+            <td width="33%"><center><font size="5px" color="white">Catálogo</font></center></td>
+            <td width="34%"><center><font size="5px" color="white">Contacto</font></center></td>
+        </tr>
+    </table>
+
+    <table width="100%">
+        <tr height="400">
+            <td width="30%" bgcolor="lightpink">
+                <marquee behavior="alternate" direction="up" scrollamount="4">
+                    <h2><font color="maroon">¡Grandes Ofertas!</font></h2>
+                    <h3><font color="carmine">Hasta 50% de descuento</font></h3>
+                </marquee>
+            </td>
+
+            <td width="70%" bgcolor="white" valign="top">
+                <form action="/comprar" method="post">
+                    <table width="100%" border="1" bordercolor="darkblue" cellspacing="5" cellpadding="10">
+                        <tr bgcolor="lightpink">
+                            <td colspan="2" align="center">
+                                <font size="5" color="darkred"><b>Formulario de Compra</b></font>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td bgcolor="#FFD4D4" width="40%">
+                                <b><font color="black">Nombre:</font></b>
+                            </td>
+                            <td>
+                                <input type="text" id="nombre" name="nombre" size="40">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td bgcolor="#FFD4D4">
+                                <b><font color="black">Correo:</font></b>
+                            </td>
+                            <td>
+                                <input type="email" id="email" name="email" size="40">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td bgcolor="#FFD4D4">
+                                <b><font color="black">Dirección:</font></b>
+                            </td>
+                            <td>
+                                <input type="text" id="direccion" name="direccion" size="50">
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#FFEFD0">
+                            <td colspan="2" align="center">
+                                <b><font size="4">Elige tu prenda</font></b><br>
+                                <input type="radio" id="camiseta" name="prenda" value="camiseta" checked> Camiseta
+                                <input type="radio" id="pantalon" name="prenda" value="pantalon"> Pantalón
+                                <input type="radio" id="chaqueta" name="prenda" value="chaqueta"> Chaqueta
+                                <input type="radio" id="zapatillas" name="prenda" value="zapatillas"> Zapatillas
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td bgcolor="#FFD4D4"><b>Talla</b></td>
+                            <td>
+                                <select id="talla" name="talla">
+                                    <option value="s">S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td bgcolor="#FFD4D4"><b>Forma de Pago</b></td>
+                            <td>
+                                <select id="pago" name="pago">
+                                    <option value="tarjeta">Tarjeta</option>
+                                    <option value="paypal">PayPal</option>
+                                    <option value="efectivo">Efectivo</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="#FFEFD0">
+                            <td colspan="2" align="center">
+                                <b><font size="4">Tu opinión</font></b><br>
+                                <input type="checkbox" id="bueno" name="opinion" value="bueno"> Bueno
+                                <input type="checkbox" id="regular" name="opinion" value="regular"> Regular
+                                <input type="checkbox" id="malo" name="opinion" value="malo"> Malo
+                            </td>
+                        </tr>
+
+                        <tr bgcolor="lightpink">
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Comprar" style="width:100px; height:30px;">
+                                <input type="reset" value="Borrar" style="width:100px; height:30px;">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
